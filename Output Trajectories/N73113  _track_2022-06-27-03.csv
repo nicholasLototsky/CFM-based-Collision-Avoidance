@@ -1,0 +1,2 @@
+callsign,level_1,time,icao24,lat,lon,velocity,heading,vertrate,onground,alert,spi,squawk,baroaltitude,geoaltitude,lastposupdate,lastcontact
+N73113  ,4086,1656298810,a9d159,34.138897394729874,-118.36509704589844,50.66685802987195,336.0375110254218,0.32512,False,False,False,,594.36,579.12,1656298809.997,1656298809.997

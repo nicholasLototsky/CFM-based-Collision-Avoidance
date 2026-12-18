@@ -1,0 +1,2 @@
+callsign,level_1,time,icao24,lat,lon,velocity,heading,vertrate,onground,alert,spi,squawk,baroaltitude,geoaltitude,lastposupdate,lastcontact
+ASA514  ,1702886,1656305990,ab77ee,33.718810000662074,-118.6468505859375,178.03181786013877,163.03116787125154,-9.42848,False,False,False,6640.0,4038.6,4312.92,1656305989.625,1656305989.897

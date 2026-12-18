@@ -1,0 +1,2 @@
+callsign,level_1,time,icao24,lat,lon,velocity,heading,vertrate,onground,alert,spi,squawk,baroaltitude,geoaltitude,lastposupdate,lastcontact
+N123GJ  ,2272258,1656291590,a05f76,33.88435363769531,-117.70045689174106,33.832271886664664,261.2538377374448,2.27584,False,False,False,,838.2,838.2,1656291589.696,1656291589.914

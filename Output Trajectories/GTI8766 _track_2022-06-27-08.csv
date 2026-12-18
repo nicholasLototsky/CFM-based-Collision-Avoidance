@@ -1,0 +1,2 @@
+callsign,level_1,time,icao24,lat,lon,velocity,heading,vertrate,onground,alert,spi,squawk,baroaltitude,geoaltitude,lastposupdate,lastcontact
+GTI8766 ,1785,1656316810,a55e46,33.799530029296875,-118.6365929428412,163.1136355805374,262.0232312124734,11.70432,False,False,False,,1455.42,1493.52,1656316809.755,1656316809.963
