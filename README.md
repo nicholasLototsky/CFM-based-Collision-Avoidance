@@ -30,4 +30,4 @@ PlottingScript.m : MATLAB script to generate plots for the paper
 
 training_context.csv and training_trajectories.csv: the training data
 
-flight_trajectory_generation.py : the trained neural network parameters
+The neural network trained parameters are excluded from this GitHub repo because they exceed the 100 MB file limit.
