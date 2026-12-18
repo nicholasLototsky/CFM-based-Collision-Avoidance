@@ -16,11 +16,11 @@ pymap3d
 folium
 
 ## Files:
-ConditionalFlowMatching.py : my existing implementation of CFM.
+ConditionalFlowMatching.py : my existing implementation of CFM
 
 training.py : training script (with several data validation options available through booleans set by the user)
 
-evaluation.py : a displacement error evaluation script
+evaluation.py : the TCAS and CFM-augmented TCAS model implementations
 
 parser.py : an ADS-B data parsing script to extract training trajectories
 
