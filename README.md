@@ -27,3 +27,5 @@ parser.py : an ADS-B data parsing script to extract training trajectories
 PlottingScript.m : MATLAB script to generate plots for the paper
 
 training_context.csv and training_trajectories.csv: the training data
+
+flight_trajectory_generation.py : the trained neural network parameters
